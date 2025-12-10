@@ -1,0 +1,4 @@
+com\example\appareil\AppareilApplication.class
+com\example\appareil\entity\Categorie.class
+com\example\appareil\entity\Appareil.class
+com\example\appareil\cotroller\CategorieController.class
